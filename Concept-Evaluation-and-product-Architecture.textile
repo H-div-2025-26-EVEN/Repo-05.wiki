@@ -1,7 +1,6 @@
 ### Task 3 – Justification for the Scores Given
 
 | Design No | Objective | Score Allocated | Justification for the Score |
-|-----------|-----------|-----------------|------------------------------|
 | 1 | Safety | + | Mechanical motion with minimal electrical hazards. |
 | 1 | Ease of use | + | Automatic motion once cam rotates. |
 | 1 | Probability | + | Cam-follower reliably converts rotary motion to oscillating motion. |
@@ -38,7 +37,6 @@ Selected Design
 ### Activity 2.1 – Functional Clustering
 
 | Serial No | System / Function | Description |
-|-----------|------------------|-------------|
 | 1 | Drive System | Provides motion to operate the machine. |
 | 2 | Carrier Movement | Moves thread carriers around the braiding path. |
 | 3 | Braiding Formation | The stage where threads cross and form the braid. |
@@ -64,7 +62,6 @@ Selected Design
 #### Interaction between Subsystem 1 and Subsystem 2 (with Subsystem 3)
 
 | Interaction Type | Subsystem 1 | Subsystem 2 | Subsystem 3 Description |
-|------------------|-------------|-------------|--------------------------|
 | Spatial | Spatial | Spatial | Located below braiding point |
 | Data | Data | Data | Motion control for braiding |
 | Material | Material | Material | Rotational motion |
@@ -74,7 +71,6 @@ Selected Design
 #### Interaction between Subsystem 2 and Subsystem 1 (with Subsystem 3)
 
 | Interaction Type | Subsystem 2 | Subsystem 1 | Subsystem 3 Description |
-|------------------|-------------|-------------|--------------------------|
 | Spatial | Spatial | Spatial | Surrounds braiding area |
 | Data | Data | Data | Controls carrier path |
 | Material | Material | Material | Carrier movement |
@@ -84,7 +80,6 @@ Selected Design
 #### Interaction between Subsystem 3 and Subsystem 1 (with Subsystem 2)
 
 | Interaction Type | Subsystem 3 | Subsystem 1 | Subsystem 2 Description |
-|------------------|-------------|-------------|--------------------------|
 | Spatial | Spatial | Spatial | At center of carrier movement |
 | Data | Data | Data | Receives carrier movement |
 | Material | Material | Material | Thread crossing |
