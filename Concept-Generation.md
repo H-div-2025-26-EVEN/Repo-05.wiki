@@ -14,17 +14,9 @@ Function Tree :
 
 Morphological Chart : 
 
-### Activity 3 – Morphological Chart
+<img width="1607" height="661" alt="image" src="https://github.com/user-attachments/assets/107b98f7-434b-459a-8266-317eb92e0dd9" />
 
-| Serial No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
-|-----------|--------------|---------|---------|---------|---------|
-| 1 | Hold yarn/thread | Bobbin holder | Spool stand | Yarn cone holder | Thread reel |
-| 2 | Rotate carriers | Gear mechanism | Belt drive | Chain drive | Motor drive |
-| 3 | Interlace threads | Circular braiding path | Track and carrier system | Horn gear mechanism | Manual braiding guide |
-| 4 | Maintain tension | Spring tensioner | Adjustable screw tensioner | Weight tension system | Roller tension control |
-| 5 | Collect braided rope | Take-up roller | Winding drum | Spool winder | Motorized winder |
-| 6 | Support structure | Steel frame | Aluminum frame | Cast iron base | Wooden frame |
-| 7 | Provide power to machine | Electric motor | Hand crank | Pedal mechanism | Battery motor |
+
 
 
 
