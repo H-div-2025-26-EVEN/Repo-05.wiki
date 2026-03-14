@@ -36,7 +36,7 @@
 
 
 
-Problem Definition 1 :    Design a compact and cost-effective braiding machine capable of producing strong and uniform braids efficiently while reducing manual effort, maintaining hygienic and consistent braiding, ensuring smooth and reliable operation, and allowing easy portability and operation.
+Problem Definition 1.1 :    Design a compact and cost-effective braiding machine capable of producing strong and uniform braids efficiently while reducing manual effort, maintaining hygienic and consistent braiding, ensuring smooth and reliable operation, and allowing easy portability and operation.
 
 ## Functions
 
@@ -51,7 +51,7 @@ Problem Definition 1 :    Design a compact and cost-effective braiding machine c
 | 7 | The machine produces the final braided output. |
 
 
-Problem Definition 2: Design a braiding machine to hold the strands, guide the strands, provide motion to the strands, interlace the strands to form a braid, maintain proper tension during braiding, support the machine components, and produce the braided output efficiently.
+Problem Definition 1.2: Design a braiding machine to hold the strands, guide the strands, provide motion to the strands, interlace the strands to form a braid, maintain proper tension during braiding, support the machine components, and produce the braided output efficiently.
 
 ## Constraints
 
@@ -66,9 +66,7 @@ Problem Definition 2: Design a braiding machine to hold the strands, guide the s
 | 7 | The total volume of the machine should not exceed 1.5 cubic feet. |
 
 
-Problem Definition 3 :  Design a braiding machine whose total volume does not exceed 1.5 cubic feet, whose manufacturing cost does not exceed ₹5000, which is compact and portable, capable of braiding at least 2 feet per minute, uses simple and easily available materials, and requires minimum maintenance.
+Problem Definition 1.3 : Design  a braiding machine capable of producing strong, uniform, and accurate braids while ensuring  efficient operation, and the machine should be lightweight and compact to allow easy portability and convenient  in different working environments. The overall volume of the system must not exceed 1.5 cubic feet, and it should achieve a minimum braiding speed of 60 cm per minute while maintaining a manufacturing cost within ₹5000. The machine should be capable of continuous operation for up to three hours without erruption. Furthermore, the system must incorporate functional features such as providing an alert or notification upon completion of each rope. It ensures proper movement of bobbin carriers to form uniform braids. The machine maintains consistent tension in the yarns during the braiding process.
 
+ 
 
-Final Problem Definition : 
-
-Design  a braiding machine capable of producing strong, uniform, and accurate braids while ensuring  efficient operation, and the machine should be lightweight and compact to allow easy portability and convenient  in different working environments. The overall volume of the system must not exceed 1.5 cubic feet, and it should achieve a minimum braiding speed of 60 cm per minute while maintaining a manufacturing cost within ₹5000. The machine should be capable of continuous operation for up to three hours without erruption. Furthermore, the system must incorporate functional features such as providing an alert or notification upon completion of each rope. It ensures proper movement of bobbin carriers to form uniform braids. The machine maintains consistent tension in the yarns during the braiding process.
