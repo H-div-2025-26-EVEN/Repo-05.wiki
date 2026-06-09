@@ -1,4 +1,4 @@
-### Task 3 – Justification for the Scores Given
+## 5.1 Task 3 – Justification for the Scores Given
 
 | Design No | Objective | Score Allocated | Justification for the Score |
 | 1 | Safety | + | Mechanical motion with minimal electrical hazards. |
