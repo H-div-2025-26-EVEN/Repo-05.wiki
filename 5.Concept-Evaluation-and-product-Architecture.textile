@@ -1,8 +1,6 @@
 ```markdown
 # 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
 
----
-
 ## 5.1 Introduction
 
 Concept evaluation is carried out to compare the generated design concepts and identify the most suitable solution based on functionality, manufacturability, cost, safety, reliability, and ease of operation.
