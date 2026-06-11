@@ -1,124 +1,138 @@
+```markdown
 # 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
+
+---
 
 ## 5.1 Introduction
 
-Concept evaluation is carried out to compare the generated design concepts and identify the most suitable solution based on functionality, manufacturability, cost, safety, reliability, and ease of operation. Five different concepts were generated and analyzed before selecting the final design.
+Concept evaluation is carried out to compare the generated design concepts and identify the most suitable solution based on functionality, manufacturability, cost, safety, reliability, and ease of operation.
+
+Five different concepts were generated and analyzed before selecting the final design.
 
 ---
 
 ## 5.2 Generated Concepts
 
-| Concept       | Description                                                                                                                                                                                                   |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Concept 1** | Worm gear driven braiding mechanism with carrier carriage system and traction device.                                                                                                                         |
-| **Concept 2** | Rotating braiding plate with fixed thread carriers and motor drive.                                                                                                                                           |
-| **Concept 3** | Compact motor-driven braiding machine using a pulley-belt transmission and interlacing bobbin mechanism.                                                                                                      |
+| Concept | Description |
+|:---------|:------------|
+| **Concept 1** | Worm gear driven braiding mechanism with carrier carriage system and traction device. |
+| **Concept 2** | Rotating braiding plate with fixed thread carriers and motor drive. |
+| **Concept 3** | Compact motor-driven braiding machine using a pulley-belt transmission and interlacing bobbin mechanism. |
 | **Concept 4** | Gear train and guide pulley mechanism braiding machine in which a DC motor drives a gear train connected to spool holders through guide pulleys for controlled yarn feeding and synchronized braid formation. |
-| **Concept 5** | Mini braiding machine with compact frame, simplified carrier system, and low-power motor drive designed for small-scale braid production and portability.                                                     |
+| **Concept 5** | Mini braiding machine with compact frame, simplified carrier system, and low-power motor drive designed for small-scale braid production and portability. |
 
 ---
 
 ## 5.3 Concept Evaluation Criteria
 
-| Criteria              | Weightage (%) |
-| --------------------- | ------------: |
-| Functionality         |            25 |
-| Reliability           |            20 |
-| Ease of Manufacturing |            15 |
-| Cost                  |            15 |
-| Safety                |            15 |
-| Portability           |            10 |
+| Criteria | Weightage (%) |
+|:----------|--------------:|
+| Functionality | 25 |
+| Reliability | 20 |
+| Ease of Manufacturing | 15 |
+| Cost | 15 |
+| Safety | 15 |
+| Portability | 10 |
 
 ---
 
 ## 5.4 Concept Evaluation Matrix
 
-| Criteria              |  Weight | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
-| --------------------- | ------: | --------: | --------: | --------: | --------: | --------: |
-| Functionality         |      25 |         3 |         3 |         5 |         4 |         3 |
-| Reliability           |      20 |         3 |         3 |         5 |         5 |         3 |
-| Ease of Manufacturing |      15 |         2 |         4 |         4 |         4 |         5 |
-| Cost                  |      15 |         2 |         4 |         4 |         4 |         5 |
-| Safety                |      15 |         3 |         4 |         5 |         4 |         4 |
-| Portability           |      10 |         2 |         3 |         5 |         4 |         5 |
-| **Total Score**       | **100** |  **2.65** |  **3.55** |  **4.75** |  **4.10** |  **3.85** |
+| Criteria | Weight | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+|:---------|-------:|----------:|----------:|----------:|----------:|----------:|
+| Functionality | 25 | 3 | 3 | 5 | 4 | 3 |
+| Reliability | 20 | 3 | 3 | 5 | 5 | 3 |
+| Ease of Manufacturing | 15 | 2 | 4 | 4 | 4 | 5 |
+| Cost | 15 | 2 | 4 | 4 | 4 | 5 |
+| Safety | 15 | 3 | 4 | 5 | 4 | 4 |
+| Portability | 10 | 2 | 3 | 5 | 4 | 5 |
+| **Total Score** | **100** | **2.65** | **3.55** | **4.75** | **4.10** | **3.85** |
 
 ---
 
-# 5.5 Selected Concept
+# ⭐ Selected Concept
+
+## 5.5 Concept Selection
 
 After evaluating all five concepts, **Concept 4** was selected for further development because it achieved a high overall score while providing a balanced combination of functionality, reliability, and manufacturability.
 
 ---
 
-## 5.5.1 Reasons for Selection
+### Why Concept 4 Was Selected
 
-1. Efficient and controlled power transmission using gear train.
-2. Smooth and accurate yarn tension control using guide pulleys.
-3. Good structural stability and reliable operation.
-4. Moderate manufacturing complexity with achievable fabrication.
-5. Better synchronization of spool rotation and yarn feeding.
-6. Suitable for semi-automatic operation and future upgrades.
-7. Improved consistency in braid formation.
-8. Balanced performance between cost and functionality.
+- ✅ Efficient and controlled power transmission using gear train
+- ✅ Smooth and accurate yarn tension control using guide pulleys
+- ✅ Good structural stability and reliable operation
+- ✅ Moderate manufacturing complexity with achievable fabrication
+- ✅ Better synchronization of spool rotation and yarn feeding
+- ✅ Suitable for semi-automatic operation and future upgrades
+- ✅ Improved consistency in braid formation
+- ✅ Balanced performance between cost and functionality
 
 ---
 
-# 5.6 Modifications Made to the Selected Concept
+# 🔧 5.6 Modifications Made to the Selected Concept
 
 The original Concept 4 was refined and improved during implementation to enhance performance, durability, and automation capability.
 
----
+### Major Modifications
 
-## 5.6.1 Major Modifications
-
-1. Gear train system was optimized for smooth torque transmission.
-2. Guide pulley layout was redesigned for better yarn tension control.
-3. DC motor used as the primary drive source.
-4. Spool holders redesigned for stable rotation.
-5. Acrylic and aluminium materials used for improved structural rigidity.
-6. Compact base frame designed for portability.
-7. Continuous braid extraction mechanism added.
-8. ESP32 microcontroller integrated for automation.
-9. IR sensor added for yarn monitoring and fault detection.
-10. Relay module used for motor control and protection.
-11. LED indicators added for system status display.
-12. Safety shutdown system included for thread breakage and tangling detection.
+- Gear train system optimized for smooth torque transmission
+- Guide pulley layout redesigned for better yarn tension control
+- DC motor adopted as the primary drive source
+- Spool holders redesigned for stable rotation
+- Acrylic and aluminium materials used for structural rigidity
+- Compact base frame developed for portability
+- Continuous braid extraction mechanism incorporated
+- ESP32 microcontroller integrated for automation
+- IR sensor added for yarn monitoring and fault detection
+- Relay module included for motor control and protection
+- LED indicators provided for system status display
+- Safety shutdown system implemented for thread breakage and tangling detection
 
 ---
 
-# 5.7 Final Prototype Features
+# ⚙️ 5.7 Final Prototype Features
 
-| Feature             | Description                          |
-| ------------------- | ------------------------------------ |
-| Drive System        | DC Motor Driven                      |
-| Control Unit        | ESP32 Microcontroller                |
-| Transmission System | Gear Train Mechanism                 |
-| Yarn Guidance       | Guide Pulley System                  |
-| Thread Holders      | Spool-Based Carriers                 |
-| Monitoring System   | IR Sensor Based Detection            |
-| Motor Control       | Relay Controlled                     |
-| Status Indication   | LED Indicators                       |
-| Structure           | Acrylic and Aluminium Frame          |
-| Output Mechanism    | Continuous Braided Thread Extraction |
-| Machine Type        | Semi-Automatic Braiding Machine      |
+| Feature | Description |
+|:---------|:------------|
+| Drive System | DC Motor Driven |
+| Control Unit | ESP32 Microcontroller |
+| Transmission System | Gear Train Mechanism |
+| Yarn Guidance | Guide Pulley System |
+| Thread Holders | Spool-Based Carriers |
+| Monitoring System | IR Sensor Based Detection |
+| Motor Control | Relay Controlled |
+| Status Indication | LED Indicators |
+| Structure | Acrylic and Aluminium Frame |
+| Output Mechanism | Continuous Braided Thread Extraction |
+| Machine Type | Semi-Automatic Braiding Machine |
 
 ---
 
-# 5.8 Prototype Description
+# 🏗️ 5.8 Prototype Description
 
 The final prototype is based on a gear train and guide pulley mechanism driven by a DC motor. The gear train ensures controlled and synchronized motion of spool holders, while guide pulleys regulate yarn direction and maintain consistent tension during operation.
 
-The braided output is continuously extracted through a guided mechanism to ensure uniform braid formation. An ESP32 microcontroller, IR sensor, and relay module are integrated to enable automation, monitoring, and safety control.
+The braided output is continuously extracted through a guided mechanism to ensure uniform braid formation.
+
+An ESP32 microcontroller, IR sensor, and relay module are integrated to enable automation, monitoring, and safety control.
 
 The combination of acrylic structural parts and aluminium supports results in a lightweight, stable, and cost-effective semi-automatic braiding machine suitable for prototype and educational applications.
 
 ---
 
-# 5.9 Conclusion
+# ✅ 5.9 Conclusion
 
-Five alternative concepts were generated and evaluated based on functionality, reliability, manufacturability, cost, safety, and portability. After detailed comparison, **Concept 4 (Gear Train and Guide Pulley Mechanism)** was selected as the most suitable design due to its balanced performance, controlled yarn handling, and reliable power transmission system.
+Five alternative concepts were generated and evaluated based on functionality, reliability, manufacturability, cost, safety, and portability.
 
-Further improvements were incorporated into the selected concept by optimizing the gear train system, refining the guide pulley arrangement, and integrating automation components such as ESP32, IR sensors, and relay modules. These modifications enhanced system performance, stability, and usability.
+After detailed comparison, **Concept 4 (Gear Train and Guide Pulley Mechanism)** was selected as the most suitable design due to its balanced performance, controlled yarn handling, and reliable power transmission system.
 
-The final product architecture effectively integrates mechanical and electrical subsystems to achieve smooth yarn interlacing and uniform braid formation with minimal human intervention. The proposed semi-automatic braiding machine satisfies the requirements of low cost, portability, safety, reliability, and efficient operation, making it suitable for small-scale and educational applications.
+Further improvements were incorporated into the selected concept by optimizing the gear train system, refining the guide pulley arrangement, and integrating automation components such as ESP32, IR sensors, and relay modules.
+
+These modifications enhanced system performance, stability, and usability.
+
+The final product architecture effectively integrates mechanical and electrical subsystems to achieve smooth yarn interlacing and uniform braid formation with minimal human intervention.
+
+The proposed semi-automatic braiding machine satisfies the requirements of low cost, portability, safety, reliability, and efficient operation, making it suitable for small-scale and educational applications.
+```
